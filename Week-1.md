@@ -27,9 +27,10 @@
 - Liking festivals
 - Liking other users
 
-## Moodboard
+## Design specification
 
+### Moodboard
 ![Moodboard](https://github.com/Mokerstier/blokTechProject/blob/master/Moodboard/Moodboard-1%404x.png)
 
-## StyleGuide
+### StyleGuide
 
