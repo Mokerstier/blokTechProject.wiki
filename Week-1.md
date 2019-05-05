@@ -2,6 +2,29 @@
 
 ## Competitor analysis
 
+### E-matching
+#### Description
+E-Matching is an online dating tool for people 18+, with higher educations. By filling out a series of questions through a form u'll get matched on interests and location.
+
+#### Target audience
+E-matching is made for everyone older then 18 years with a higher education.
+
+#### USP's
+- Profiles get checked manually
+- Helpdesk to help with your profile and dating advice
+- Inactive profiles will be deleted
+
+#### Pro's
+- Helpdesk
+- No fake accounts
+- Possibly good matches because of the personal data you have to deliver
+- Less inactive users (they will be deleted)
+
+#### Con's
+- You'll have to pay to start a conversation
+- Loads of questions to answer before you can start searching (40 or more questions)
+- Loads of personal information you'll have to supply
+
 ## User specifications
 
 ### User search
@@ -14,7 +37,8 @@
 - Registering
 - Complete profile
 - Add events to visit this summer
-
+- Searching for other users
+- Upgrading account
 
 ### User intentions
 - Looking for festival/summer buddy
@@ -26,6 +50,17 @@
 - Sending pictures
 - Liking festivals
 - Liking other users
+
+### Persona
+<img src="https://d49r1np2lhhxv.cloudfront.net/www/admin/uploads/images/10FestivalLooks_Guy.jpg" width="200" />
+
+Source : [Festicket](https://www.festicket.com/magazine/features/10-festival-looks-wear-summer/)
+
+Barry is a 25 years old single student, he really enjoys a good festival but his friends don't really fancy the same music that he's interested in. So instead of going with his friends, he is now looking to find new people that like to visit the same festivals as him and maybe even a romance.
+
+## Job stories
+
+### I want to
 
 ## Design specification
 
