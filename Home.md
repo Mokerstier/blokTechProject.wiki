@@ -12,6 +12,6 @@
 ## Things to do before lesson-3
 
 - [X] Create a wiki
-- [ ] Complete page for [week 1](https://github.com/Mokerstier/blokTechProject/wiki/Week-1)
-- [ ] Complete page for week 2
+- [X] Complete page for [week 1](https://github.com/Mokerstier/blokTechProject/wiki/Week-1)
+- [ ] Complete page for [week 2](https://github.com/Mokerstier/blokTechProject/wiki/Week-2)
 - [ ] Add a page for week 3
