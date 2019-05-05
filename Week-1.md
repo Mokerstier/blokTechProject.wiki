@@ -59,18 +59,18 @@ Source : [Festicket](https://www.festicket.com/magazine/features/10-festival-loo
 Barry is a 25 years old single student, he really enjoys a good festival but his friends don't really fancy the same music that he's interested in. So instead of going with his friends, he is now looking to find new people that like to visit the same festivals as him and maybe even a romance.
 
 ## Job stories
-### When I'm searching for a relationship online, I want to add festivals, party's or destinations i'm about to travel, so other people that go there too can see where i'm going.
+### 1:When I'm searching for a relationship online, I want to add festivals, party's or destinations i'm about to travel, so other people that go there too can see where i'm going.
 
-### When I'm searching for a relationship online, I want to see the people that attend to the same festivals as me, so I can get in contact with them.
+### 2:When I'm searching for a relationship online, I want to see the people that attend to the same festivals as me, so I can get in contact with them.
 
-### **When** I'm online dating, **I want to** be able to find people that go to the same festival, **so that** we can send messages and maybe meet-up before the event starts. 
+### 3:When I'm going to an event, I want to be able to invite people, so they can tag along.
 
-### When i'm going to an event, I want to be able to invite people, so they can tag along.
+### 4:When I'm searching for a relationship online, I want to notify other people I like them, so we can start a conversation.
 
 ## Design specification
 
-### Moodboard
-![Moodboard](https://github.com/Mokerstier/blokTechProject/blob/master/Moodboard/Moodboard-1%404x.png)
+### Mood-board
+![Mood-board](https://github.com/Mokerstier/blokTechProject/blob/master/Moodboard/Moodboard-1%404x.png)
 
 ### StyleGuide
 
