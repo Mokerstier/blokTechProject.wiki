@@ -1,8 +1,8 @@
 # Table of contents
-1. Competitor analysis
-2. User specifications
-3. Job stories
-4. Design specification
+1. [Competitor analysis](https://github.com/Mokerstier/blokTechProject/wiki/Week-1:-Context-&-User-Interaction#1-competitor-analysis)
+2. [User specifications](https://github.com/Mokerstier/blokTechProject/wiki/Week-1:-Context-&-User-Interaction#2-user-specifications)
+3. [Job stories](https://github.com/Mokerstier/blokTechProject/wiki/Week-1:-Context-&-User-Interaction#3-job-stories)
+4. [Design specification](https://github.com/Mokerstier/blokTechProject/wiki/Week-1:-Context-&-User-Interaction#4-design-specification)
   - Mood-board
   - Styleguide
 
