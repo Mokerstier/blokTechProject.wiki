@@ -89,7 +89,7 @@ Source : [Festicket](https://www.festicket.com/magazine/features/10-festival-loo
 Barry is a 25 years old single student, he really enjoys a good festival but his friends don't really fancy the same music that he's interested in. So instead of going with his friends, he is now looking to find new people that like to visit the same festivals as him and maybe even a romance.
 
 # 3. Job stories
-### 1:When I'm searching for a relationship online, I want to add festivals, party's or destinations i'm about to travel, so other people that go there too can see where i'm going.
+### 1:When I'm searching for a relationship online, I want to add festivals or party's I'm about to travel, so other people that go there too can see where i'm going.
 
 ### 2:When I'm searching for a relationship online, I want to see the people that attend to the same festivals as me, so I can get in contact with them.
 
