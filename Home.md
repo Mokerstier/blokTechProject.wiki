@@ -1,5 +1,5 @@
 # Welcome to the blokTechProject wiki!
-## SumMeet - datingApp
+## partE-match - datingApp
 
 - In this wiki all research and design choices will be collected.
 
@@ -7,7 +7,7 @@
 
 - First concept: Dating app for festival visitors.
 
-- Name of the app: `SumMeet`
+- Name of the app: `partE-match`
 
 ## Things to do before lesson-3
 
